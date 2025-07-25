@@ -1,0 +1,867 @@
+:root {
+    --blue: #0d6efd;
+    --white: #fff;
+    --black: #000;
+    --gray: #6c757d;
+    --whitesmoke: #F5F5F5;
+
+    --lightblue: #9ec3fa;
+    --lightgray: #c8cdd0;
+
+    --light: #f8f9fa;
+    --dark: #212529;
+
+    --primary: #0d6efd;
+    --secondary: #6c757d;
+
+    --primary-hover: #0a58ca;
+    --secondary-hover: #565e64;
+
+    --black-rgb: 0, 0, 0;
+    --white-rgb: 1, 1, 1;
+
+    /* --font-family: "Poppins", sans-serif; */
+
+    --font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+
+    --container-width: 1320px;
+}
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: var(--font-family);
+    scroll-behavior: smooth;
+}
+
+
+/* Useful CSS reference class */
+.container {
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding-inline: 16px;
+}
+
+/* Components Style */
+.btn {
+    display: inline-block;
+    font-weight: 400;
+    text-align: center;
+    vertical-align: middle;
+    cursor: pointer;
+    border: 1px solid transparent;
+    padding: 6px 12px;
+    font-size: 16px;
+    border-radius: 4px;
+}
+
+
+
+
+/* Header */
+
+.header-section {
+    position: relative;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+.collapse-header-container {
+    /* overflow: hidden; */
+    background-color: var(--dark);
+
+}
+
+.collapse-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    overflow: hidden;
+
+    max-height: 0;
+    transition: max-height 0.4s ease-out;
+
+    /* display: none;
+    transition: display 1s ease-out; */
+}
+
+.about-wrapper {
+    display: flex;
+    flex-direction: column;
+    padding: 24px 0;
+}
+
+.about-title {
+    color: var(--white);
+    font-size: 24px;
+    font-weight: 500;
+}
+
+.about-description {
+    color: var(--gray);
+    margin-top: 8px;
+    font-size: 16px;
+}
+
+.contact-wrapper {
+    display: flex;
+    flex-direction: column;
+    /* margin-left: 200PX; */
+    margin: 0 auto;
+    padding: 24px 0;
+
+}
+
+.contact-title {
+    color: var(--white);
+    font-size: 24px;
+    font-weight: 500;
+    text-align: left;
+}
+
+.contact-group {
+    display: flex;
+    flex-direction: column;
+    margin-top: 8px;
+}
+
+.contact-group a {
+    color: var(--white);
+    font-size: 16px;
+}
+
+.navbar {
+    position: relative;
+    background-color: var(--dark);
+    padding: 8px 0;
+}
+
+.navbar-content-wrapper {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.navbar-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.navbar-logo img {
+    height: 30px;
+}
+
+
+.menu-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid var(--white);
+    opacity: 0.3;
+    border-radius: 4px;
+    padding: 6px 12px;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+.menu-btn svg {
+    fill: var(--white);
+    opacity: 1;
+    width: 30px;
+    height: 30px;
+}
+
+.menu-btn svg:focus {
+    border-color: var(--gray);
+    box-shadow: 0 0 0 4px var(--white);
+}
+
+
+/* Hero Section */
+.hero-section {
+    padding: 96px 0;
+}
+
+.hero-content-wrapper {
+    color: var(--black);
+    text-align: center;
+    margin: 0 auto;
+    max-width: 660px;
+}
+
+.hero-title {
+    font-size: 40px;
+    font-weight: 300;
+    color: var(--dark);
+}
+
+.hero-description {
+    /* max-width: 546px; */
+    /* margin: 0 auto; */
+    line-height: 25px;
+    color: var(--gray);
+    font-size: 20px;
+    font-weight: 300;
+    /* padding: 16px 0; */
+    margin-top: 16px;
+}
+
+.hero-btn-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-top: 24px;
+    gap: 4px;
+}
+
+.btn-primary {
+    position: relative;
+    background-color: var(--primary);
+    color: var(--white);
+    border: 1px solid var(--primary);
+    transition: background-color 0.3s ease-in;
+}
+
+.btn-primary:focus {
+    border-color: var(--primary-hover);
+    box-shadow: 0 0 0 4px var(--lightblue);
+
+}
+
+
+.btn-primary:hover {
+    background-color: var(--primary-hover);
+}
+
+.btn-secondary {
+    position: relative;
+    background-color: var(--secondary);
+    border: 1px solid var(--secondary);
+    color: var(--white);
+    transition: background-color 0.3s ease-in;
+}
+
+.btn-secondary:focus {
+    border-color: var(--secondary-hover);
+    box-shadow: 0 0 0 4px var(--lightgray);
+}
+
+.btn-secondary:hover {
+    background-color: var(--secondary-hover);
+}
+
+/* Album Section */
+.album-section {
+    background-color: var(--whitesmoke);
+    padding: 50px 0;
+}
+
+.album-card-wrapper {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+}
+
+.album-card {
+    max-width: 420px;
+    border: 1px solid rgba(var(--black-rgb), 0.125);
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    color: var(--white);
+    box-shadow: 0 0.5px 1px rgba(var(--black-rgb), 0.75);
+    height: 100%;
+
+}
+
+.album-card-image {
+    aspect-ratio: 420/225;
+}
+
+.album-card-img {
+    width: 100%;
+    height: 100%;
+}
+
+.album-card-details {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    gap: 10px;
+}
+
+.album-card-description {
+    font-size: 16px;
+    color: var(--gray);
+
+}
+
+.album-card-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: auto;
+    width: 100%;
+    margin-bottom: 0;
+}
+
+.album-card-btn-group {
+    display: inline-flex;
+    /* needed for focus border */
+}
+
+.btn-outline {
+    font-size: 14px;
+    padding: 6px 10px;
+    border: 1px solid var(--gray);
+    color: var(--gray);
+    cursor: pointer;
+}
+
+.album-card-btn-group::after {
+    content: "";
+    clear: both;
+    display: table;
+}
+
+.album-card-btn-group button:not(:last-child) {
+    border-right: none;
+}
+
+.btn-outline:focus {
+    /* border-color: var(--lightgray); */
+    box-shadow: 0 0 0 .25rem var(--lightgray);
+    z-index: 5;
+}
+
+.btn-outline:hover {
+    background-color: var(--gray);
+    color: var(--white);
+}
+
+.album-card-timer {
+    color: var(--gray);
+    font-size: 14px;
+    /* margin: 0; */
+}
+
+
+/* Footer */
+.footer-section {
+    position: relative;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 48px 0;
+
+}
+
+.footer-content-wrapper {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.footer-left {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-left p {
+    font-size: 16px;
+    color: var(--gray);
+}
+
+.footer-content-wrapper a {
+    font-size: 16px;
+}
+
+.footer-content-wrapper a:link {
+    color: var(--blue);
+}
+
+.footer-content-wrapper a:visited {
+    color: var(--blue);
+}
+
+#toast {
+    max-width: 250px;
+    left: 50%;
+    bottom: 10%;
+    background-color: var(--gray);
+    color: var(--white);
+    z-index: 20;
+    font-siZe: 17px;
+    position: fixed;
+    border-radius: 4px;
+    padding: 14px;
+    visibility: hidden;
+}
+
+#toast.show {
+    visibility: visible;
+    animation: fadeInOut 3s ease-in-out; 
+}
+
+@keyframes fadeInOut {
+    0% { opacity: 0; }
+    30% { opacity: 1; }
+    60% { opacity: 1; }
+    100% { opacity: 0; }
+}
+
+/* Responsive Design */
+/* 425px, 640px, 768px, 1024px, 1280px, 1536px */
+@media only screen and (max-width:425px) {
+
+    /* Header Section */
+    .collapse-content {
+        grid-template-columns: 1fr;
+    }
+
+
+    .about-title {
+        font-size: 20px;
+    }
+
+    .about-description {
+        font-size: 14px;
+    }
+
+    .contact-wrapper {
+        margin-left: 0;
+    }
+
+    .contact-title {
+        font-size: 20px;
+    }
+
+    .contact-group a {
+        font-size: 14px;
+    }
+
+    .title-logo img {
+        height: 24px;
+    }
+
+    .title-logo svg {
+        width: 26px;
+        height: 26px;
+    }
+
+    .menu-btn svg {
+        width: 20px;
+        height: 20px;
+    }
+
+
+    /* Hero Section */
+
+    .hero-title {
+        font-size: 30px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+        word-spacing: 1px;
+    }
+
+    .hero-btn-wrapper {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+        font-size: 12px;
+        width: fit-content;
+
+    }
+
+    /* Album Cards */
+    .album-card-wrapper {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+
+    .btn-outline {
+        font-size: 14px;
+        padding: 2px 6px;
+    }
+
+    .album-card-description {
+        font-size: 14px;
+        text-align: left;
+    }
+
+    .album-card-timer {
+        font-size: 14px;
+    }
+
+
+    /* Footer */
+    .footer-content-wrapper {
+        flex-direction: column;
+    }
+
+    .footer-left {
+        gap: 14px;
+    }
+
+    .footer-left p {
+        font-size: 14px;
+    }
+
+    .footer-right {
+        text-align: right;
+
+    }
+
+    .footer-content-wrapper a {
+        font-size: 14px;
+    }
+
+}
+
+
+/* 425px, 768px, 1024px, 1280px */
+@media only screen and (min-width: 426px) and (max-width: 640px) {
+
+    .about-title {
+        font-size: 20px;
+    }
+
+    .about-description {
+        font-size: 14px;
+    }
+
+    .contact-title {
+        font-size: 20px;
+    }
+
+    .contact-group a {
+        font-size: 14px;
+    }
+
+    .title-logo img {
+        height: 24px;
+    }
+
+    .title-logo svg {
+        width: 28px;
+        height: 28px;
+    }
+
+    .menu-btn svg {
+        width: 25px;
+        height: 25px;
+    }
+
+
+
+    /* Hero Section */
+
+    .hero-title {
+        font-size: 30px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+        word-spacing: 1px;
+    }
+
+
+
+    .btn-primary,
+    .btn-secondary {
+        font-size: 12px;
+        width: fit-content;
+
+    }
+
+    /* Album Cards */
+    .album-card-wrapper {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .album-card-description {
+        font-size: 12px;
+        text-align: left;
+    }
+
+    .btn-outline {
+        font-size: 12px;
+        padding: 2px 6px;
+    }
+
+
+    .album-card-timer {
+        font-size: 12px;
+    }
+
+    /* Footer */
+    .footer-left p {
+        font-size: 12px;
+    }
+
+    .footer-content-wrapper a {
+        font-size: 12px;
+
+    }
+
+
+
+}
+
+
+
+
+/* 425px, 768px, 1024px, 1280px */
+@media only screen and (min-width: 641px) and (max-width:768px) {
+
+    .about-title {
+        font-size: 20px;
+    }
+
+    .about-description {
+        font-size: 14px;
+    }
+
+    .contact-title {
+        font-size: 20px;
+    }
+
+    .contact-group a {
+        font-size: 14px;
+    }
+
+    .title-logo img {
+        height: 24px;
+    }
+
+    .title-logo svg {
+        width: 28px;
+        height: 28px;
+    }
+
+    .menu-btn svg {
+        width: 25px;
+        height: 25px;
+    }
+
+
+
+    /* Hero Section */
+
+    .hero-title {
+        font-size: 30px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+        word-spacing: 1px;
+    }
+
+    .hero-btn-wrapper {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+        font-size: 12px;
+        width: fit-content;
+    }
+
+    /* Album Cards */
+    .album-card-wrapper {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .album-card-description {
+        font-size: 12px;
+        text-align: left;
+    }
+
+    .btn-outline {
+        font-size: 12px;
+        padding: 2px 6px;
+    }
+
+
+    .album-card-timer {
+        font-size: 12px;
+    }
+
+    /* Footer */
+    .footer-left p {
+        font-size: 12px;
+    }
+
+    .footer-content-wrapper a {
+        font-size: 12px;
+
+    }
+
+
+
+}
+
+
+@media only screen and (min-width: 769px) and (max-width:1024px) {
+
+    .navbar-logo img {
+        height: 26px;
+    }
+
+
+    .menu-btn svg {
+        width: 25px;
+        height: 25px;
+    }
+
+
+    /* Hero Section */
+    .hero-title {
+        font-size: 30px;
+    }
+
+    .hero-description {
+        font-size: 18px;
+        word-spacing: 1px;
+    }
+
+    .hero-btn-wrapper {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+        font-size: 14px;
+        width: fit-content;
+
+    }
+
+
+
+    /* Album Cards */
+    .album-card-wrapper {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .album-card-wrapper {
+        justify-content: space-evenly;
+    }
+
+    .album-card-description {
+        font-size: 14px;
+        text-align: left;
+    }
+
+    .btn-outline {
+        font-size: 14px;
+        padding: 2px 6px;
+    }
+
+
+    .album-card-timer {
+        font-size: 14px;
+    }
+
+    /* Footer */
+    .footer-left p {
+        font-size: 14px;
+    }
+
+    .footer-content-wrapper a {
+        font-size: 14px;
+
+    }
+
+
+
+}
+
+
+@media only screen and (min-width: 1025px) and (max-width: 1280px) {
+
+    .navbar-logo img {
+        height: 28px;
+    }
+
+    .navbar-logo svg {
+        width: 28px;
+        height: 28px;
+    }
+
+    .menu-btn svg {
+        width: 25px;
+        height: 25px;
+    }
+
+    .hero-description {
+        /* font-size: 16px; */
+        word-spacing: 1px;
+    }
+
+    .hero-btn-wrapper {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    /* Album Cards */
+
+    .album-card-wrapper {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .album-card-description {
+        /* font-size: 16px; */
+        text-align: left;
+    }
+
+    .btn-outline {
+        /* font-size: 12px; */
+        padding: 2px 6px;
+    }
+
+
+    .album-card-timer {
+        font-size: 12px;
+    }
+
+    /* Footer */
+    .footer-left p {
+        font-size: 16px;
+    }
+
+    .footer-content-wrapper a {
+        font-size: 16px;
+
+    }
+
+
+}
+
+
+/* 478 */
+/* 720 */
+/* 992 */
+/* 1024 */
+/* 1280 */
+/* 1440 */
+/* 1536 */
